@@ -1,0 +1,40 @@
+name: Fix an order
+description: Something in an order is missing, wrong or in the wrong place.
+title: "[Fix order]: "
+labels: ["fix order"]
+body:
+  - type: markdown
+    attributes:
+      value: Write in any language you like.
+  - type: input
+    id: order
+    attributes:
+      label: Which order?
+      description: Its name, or a link to its page.
+      placeholder: e.g. https://storylined.fyi/mcu
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      multiple: true
+      options:
+        - A title is missing
+        - A title is in the wrong place
+        - A title doesn't belong there
+        - A date, name or episode number is wrong
+        - A note is wrong or has a spoiler
+        - Something else
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change?
+      description: Name the titles, and say where they should go. Please warn about spoilers.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Links
+      description: Pages that back this up, if you have any.

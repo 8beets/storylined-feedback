@@ -1,0 +1,36 @@
+name: Add an order
+description: Suggest a watch or reading order that Storylined doesn't have yet.
+title: "[New order]: "
+labels: ["new order"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in any language you like. Please look at [all the orders](https://storylined.fyi/orders) first, in case it is already there.
+        You can also [write the order yourself](https://storylined.fyi/new) on Storylined and share it.
+  - type: input
+    id: name
+    attributes:
+      label: What is it an order of?
+      placeholder: e.g. Doctor Who, or the films of Studio Ghibli
+    validations:
+      required: true
+  - type: textarea
+    id: titles
+    attributes:
+      label: What belongs in it, and in which order?
+      description: Films, series, seasons, episodes, books or comics. A rough list is fine, and so is leaving it to us.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this order?
+      description: For example, if it follows the story or the release dates, and what can be skipped. Please warn about spoilers.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Links
+      description: Pages or lists that explain the order, or your own version on Storylined.
